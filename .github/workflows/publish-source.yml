@@ -1,0 +1,41 @@
+name: Publish verified source tree
+on:
+  push:
+    branches: [publish-0.1.0]
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'libanima/libanima'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Verify and publish
+        shell: bash
+        env:
+          TREE: 4a487b7090200ceb9b16fef1da9aab671e301a73
+          ZIP: libanima-source-tree.zip
+        run: |
+          set -euo pipefail
+          printf '%s  %s\n' b733188127ac51d24412b64b972120b20b1b5e3d2ca19fc6667820b568762a32 "$ZIP" | sha256sum --check --strict -
+          git fetch --no-tags origin refs/heads/main
+          base=$(git rev-parse FETCH_HEAD)
+          unzip -p "$ZIP" tree.pack | git index-pack --fix-thin --stdin
+          git fsck --strict --connectivity-only --no-dangling "$TREE"
+          test "$(git ls-tree -r --name-only "$TREE" | wc -l)" -eq 591
+          if test "$(git rev-parse "$base^{tree}")" = "$TREE"; then
+            commit=$base
+          else
+            test "$(git rev-list --count "$base")" -eq 1
+            test "$(git ls-tree -r --name-only "$base")" = 'README.md'
+            commit=$(git -c 'user.name=github-actions[bot]' -c 'user.email=41898282+github-actions[bot]@users.noreply.github.com' commit-tree "$TREE" -p "$base" -m 'Publish libanima 0.1.0')
+          fi
+          git push --atomic origin "$commit:refs/heads/main" "$commit:refs/tags/v0.1.0"
+          printf '%s\n' "$commit" >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish the tagged source release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view v0.1.0 --repo "$GITHUB_REPOSITORY" >/dev/null || gh release create v0.1.0 --repo "$GITHUB_REPOSITORY" --verify-tag --title 'libanima 0.1.0' --notes 'C++17 character animation library. Installation instructions are in the source README.'
