@@ -1,0 +1,3055 @@
+{
+  "alignment": {
+    "rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "translation": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "cleanup": {
+    "blend_duration": 0.15,
+    "ground_height": 0.0,
+    "limits": {
+      "attachments": [],
+      "end": 0.0,
+      "format": "libanima.schedule",
+      "limits": [],
+      "skeleton": {
+        "format": "libanima.skeleton",
+        "joints": [
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "Root",
+            "parent": -1,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.0,
+                0.88,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "Spine",
+            "parent": 0,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.0,
+                0.2,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "Chest",
+            "parent": 1,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.0,
+                0.2,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "Neck",
+            "parent": 2,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.0,
+                0.075,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "Head",
+            "parent": 3,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.0,
+                0.075,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": true,
+            "labels": [],
+            "name": "HeadTip",
+            "parent": 4,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.0,
+                0.13,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "RightShoulder",
+            "parent": 2,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                -0.18,
+                0.04,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "RightElbow",
+            "parent": 6,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                -0.28,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "RightWrist",
+            "parent": 7,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                -0.25,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": true,
+            "labels": [],
+            "name": "RightHand",
+            "parent": 8,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                -0.09,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "LeftShoulder",
+            "parent": 2,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.18,
+                0.04,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "LeftElbow",
+            "parent": 10,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.28,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "LeftWrist",
+            "parent": 11,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.25,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": true,
+            "labels": [],
+            "name": "LeftHand",
+            "parent": 12,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.09,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "RightHip",
+            "parent": 0,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                -0.13,
+                -0.04,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "RightKnee",
+            "parent": 14,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.0,
+                -0.43,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "RightAnkle",
+            "parent": 15,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.0,
+                -0.43,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": true,
+            "labels": [],
+            "name": "RightToe",
+            "parent": 16,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.0,
+                0.0,
+                0.16
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "LeftHip",
+            "parent": 0,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.13,
+                -0.04,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "LeftKnee",
+            "parent": 18,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.0,
+                -0.43,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": false,
+            "labels": [],
+            "name": "LeftAnkle",
+            "parent": 19,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.0,
+                -0.43,
+                0.0
+              ]
+            }
+          },
+          {
+            "end_site": true,
+            "labels": [],
+            "name": "LeftToe",
+            "parent": 20,
+            "rest": {
+              "rotation_xyzw": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "translation": [
+                0.0,
+                0.0,
+                0.16
+              ]
+            }
+          }
+        ],
+        "version": 1
+      },
+      "start": 0.0,
+      "version": 1
+    },
+    "max_root_shift": 0.2,
+    "max_stretch": 1.0,
+    "position_tolerance": 0.0001,
+    "root": 0,
+    "root_filter_radius": 0,
+    "root_projection_iterations": 40
+  },
+  "feet": [
+    {
+      "chain": [
+        18,
+        19,
+        20
+      ],
+      "heel": [
+        0.0,
+        0.0,
+        -0.032
+      ],
+      "toe": [
+        0.0,
+        0.0,
+        0.16
+      ]
+    },
+    {
+      "chain": [
+        14,
+        15,
+        16
+      ],
+      "heel": [
+        0.0,
+        0.0,
+        -0.032
+      ],
+      "toe": [
+        0.0,
+        0.0,
+        0.16
+      ]
+    }
+  ],
+  "format": "libanima.retarget-profile",
+  "limits": {
+    "attachments": [],
+    "end": 0.0,
+    "format": "libanima.schedule",
+    "limits": [],
+    "skeleton": {
+      "format": "libanima.skeleton",
+      "joints": [
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Root",
+          "parent": -1,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.88,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Spine",
+          "parent": 0,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.2,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Chest",
+          "parent": 1,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.2,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Neck",
+          "parent": 2,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.075,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Head",
+          "parent": 3,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.075,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "HeadTip",
+          "parent": 4,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.13,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightShoulder",
+          "parent": 2,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.18,
+              0.04,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightElbow",
+          "parent": 6,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.28,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightWrist",
+          "parent": 7,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.25,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "RightHand",
+          "parent": 8,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.09,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftShoulder",
+          "parent": 2,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.18,
+              0.04,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftElbow",
+          "parent": 10,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.28,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftWrist",
+          "parent": 11,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.25,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "LeftHand",
+          "parent": 12,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.09,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightHip",
+          "parent": 0,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.13,
+              -0.04,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightKnee",
+          "parent": 14,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              -0.43,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightAnkle",
+          "parent": 15,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              -0.43,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "RightToe",
+          "parent": 16,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.16
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftHip",
+          "parent": 0,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.13,
+              -0.04,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftKnee",
+          "parent": 18,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              -0.43,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftAnkle",
+          "parent": 19,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              -0.43,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "LeftToe",
+          "parent": 20,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.16
+            ]
+          }
+        }
+      ],
+      "version": 1
+    },
+    "start": 0.0,
+    "version": 1
+  },
+  "map": {
+    "format": "libanima.skeleton-map",
+    "target_to_source": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "version": 1
+  },
+  "root_scale": 1.2,
+  "source_reference": {
+    "local": [
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.88,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.059964006479444595,
+          0.9982005399352042
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.075,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.075,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.13,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.18,
+          0.04,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.28,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.25,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.09,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.18,
+          0.04,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.28,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.25,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.09,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.13,
+          -0.04,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.43,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.43,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.16
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.13,
+          -0.04,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.43,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.43,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.16
+        ]
+      }
+    ],
+    "skeleton": {
+      "format": "libanima.skeleton",
+      "joints": [
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Root",
+          "parent": -1,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.88,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Spine",
+          "parent": 0,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.2,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Chest",
+          "parent": 1,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.2,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Neck",
+          "parent": 2,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.075,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Head",
+          "parent": 3,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.075,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "HeadTip",
+          "parent": 4,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.13,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightShoulder",
+          "parent": 2,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.18,
+              0.04,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightElbow",
+          "parent": 6,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.28,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightWrist",
+          "parent": 7,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.25,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "RightHand",
+          "parent": 8,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.09,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftShoulder",
+          "parent": 2,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.18,
+              0.04,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftElbow",
+          "parent": 10,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.28,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftWrist",
+          "parent": 11,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.25,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "LeftHand",
+          "parent": 12,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.09,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightHip",
+          "parent": 0,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.13,
+              -0.04,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightKnee",
+          "parent": 14,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              -0.43,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightAnkle",
+          "parent": 15,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              -0.43,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "RightToe",
+          "parent": 16,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.16
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftHip",
+          "parent": 0,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.13,
+              -0.04,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftKnee",
+          "parent": 18,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              -0.43,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftAnkle",
+          "parent": 19,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              -0.43,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "LeftToe",
+          "parent": 20,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.16
+            ]
+          }
+        }
+      ],
+      "version": 1
+    }
+  },
+  "source_root": 0,
+  "target_reference": {
+    "local": [
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.88,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.075,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.075,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.13,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.18,
+          0.04,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.28,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.25,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.09,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.18,
+          0.04,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.28,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.25,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.09,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          -0.13,
+          -0.04,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.43,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.43,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.16
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.13,
+          -0.04,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.43,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          -0.43,
+          0.0
+        ]
+      },
+      {
+        "rotation_xyzw": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          0.16
+        ]
+      }
+    ],
+    "skeleton": {
+      "format": "libanima.skeleton",
+      "joints": [
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Root",
+          "parent": -1,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.88,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Spine",
+          "parent": 0,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.2,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Chest",
+          "parent": 1,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.2,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Neck",
+          "parent": 2,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.075,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "Head",
+          "parent": 3,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.075,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "HeadTip",
+          "parent": 4,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.13,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightShoulder",
+          "parent": 2,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.18,
+              0.04,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightElbow",
+          "parent": 6,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.28,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightWrist",
+          "parent": 7,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.25,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "RightHand",
+          "parent": 8,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.09,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftShoulder",
+          "parent": 2,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.18,
+              0.04,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftElbow",
+          "parent": 10,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.28,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftWrist",
+          "parent": 11,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.25,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "LeftHand",
+          "parent": 12,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.09,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightHip",
+          "parent": 0,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              -0.13,
+              -0.04,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightKnee",
+          "parent": 14,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              -0.43,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "RightAnkle",
+          "parent": 15,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              -0.43,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "RightToe",
+          "parent": 16,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.16
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftHip",
+          "parent": 0,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.13,
+              -0.04,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftKnee",
+          "parent": 18,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              -0.43,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": false,
+          "labels": [],
+          "name": "LeftAnkle",
+          "parent": 19,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              -0.43,
+              0.0
+            ]
+          }
+        },
+        {
+          "end_site": true,
+          "labels": [],
+          "name": "LeftToe",
+          "parent": 20,
+          "rest": {
+            "rotation_xyzw": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "translation": [
+              0.0,
+              0.0,
+              0.16
+            ]
+          }
+        }
+      ],
+      "version": 1
+    }
+  },
+  "target_root": 0,
+  "version": 1,
+  "application_metadata": {
+    "label": "retained legacy schema",
+    "exact_value": 0.123456789012345
+  }
+}

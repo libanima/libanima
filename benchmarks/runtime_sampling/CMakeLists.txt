@@ -1,0 +1,32 @@
+# SPDX-License-Identifier: MPL-2.0
+cmake_minimum_required(VERSION 3.30)
+project(anima_runtime_sampling_comparison LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(OZZ_SOURCE_DIR "" CACHE PATH "Separately obtained ozz-animation source checkout")
+set(ANIMA_CORE_LIBRARY "" CACHE FILEPATH "Existing Release libanima static library, or use find_package")
+set(ANIMA_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../.." CACHE PATH "libanima source for direct-library mode")
+set(ANIMA_EIGEN_INCLUDE "${ANIMA_SOURCE_DIR}/.deps/eigen" CACHE PATH "Eigen headers for direct-library mode")
+if(NOT EXISTS "${OZZ_SOURCE_DIR}/CMakeLists.txt")
+  message(FATAL_ERROR "Supply OZZ_SOURCE_DIR. This benchmark never downloads comparator code.")
+endif()
+foreach(option tools fbx gltf data samples howtos tests)
+  set(ozz_build_${option} OFF CACHE BOOL "" FORCE)
+endforeach()
+set(ozz_build_postfix OFF CACHE BOOL "" FORCE)
+add_subdirectory("${OZZ_SOURCE_DIR}" ozz-build EXCLUDE_FROM_ALL)
+if(ANIMA_CORE_LIBRARY)
+  add_library(anima_benchmark_core STATIC IMPORTED)
+  set_target_properties(anima_benchmark_core PROPERTIES
+    IMPORTED_LOCATION "${ANIMA_CORE_LIBRARY}"
+    INTERFACE_INCLUDE_DIRECTORIES "${ANIMA_SOURCE_DIR}/include;${ANIMA_EIGEN_INCLUDE}")
+else()
+  find_package(anima 0.1 CONFIG REQUIRED COMPONENTS anima)
+  add_library(anima_benchmark_core ALIAS anima::anima)
+endif()
+add_executable(runtime_sampling main.cpp)
+target_link_libraries(runtime_sampling PRIVATE anima_benchmark_core ozz_animation_offline)
+execute_process(COMMAND git rev-parse HEAD WORKING_DIRECTORY "${OZZ_SOURCE_DIR}"
+  OUTPUT_VARIABLE OZZ_REVISION OUTPUT_STRIP_TRAILING_WHITESPACE ERROR_QUIET)
+target_compile_definitions(runtime_sampling PRIVATE
+  OZZ_REVISION="${OZZ_REVISION}" BENCHMARK_BUILD_TYPE="${CMAKE_BUILD_TYPE}")

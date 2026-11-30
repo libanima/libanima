@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: MPL-2.0
+cmake_minimum_required(VERSION 3.20)
+project(my_animation_project LANGUAGES CXX)
+option(STARTER_WITH_VIEWER "Enable the optional comparison window" OFF)
+find_package(anima 0.1 CONFIG REQUIRED COMPONENTS anima)
+add_executable(anima_starter main.cpp)
+target_link_libraries(anima_starter PRIVATE anima::anima)
+if(STARTER_WITH_VIEWER)
+  find_package(anima 0.1 CONFIG REQUIRED COMPONENTS viewer)
+  target_compile_definitions(anima_starter PRIVATE STARTER_WITH_VIEWER)
+  target_link_libraries(anima_starter PRIVATE anima::viewer)
+endif()

@@ -1,0 +1,5 @@
+# Original libanima material.
+newmtl Blue
+Kd 0.3 0.46 0.64
+d 1
+map_Kd prop.png

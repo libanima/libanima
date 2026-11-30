@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: MPL-2.0
+add_library(anima_import STATIC src/asset_io.cpp)
+add_library(anima::import ALIAS anima_import)
+set_target_properties(anima_import PROPERTIES EXPORT_NAME import POSITION_INDEPENDENT_CODE ON)
+target_link_libraries(anima_import PUBLIC anima::io)
+foreach(adapter IN ITEMS FBX GLTF OBJ USD)
+  if(ANIMA_BUILD_${adapter})
+    string(TOLOWER ${adapter} name)
+    list(APPEND anima_import_adapters ${name})
+    target_link_libraries(anima_import PRIVATE anima::${name})
+    target_compile_definitions(anima_import PRIVATE ANIMA_IMPORT_${adapter})
+  endif()
+endforeach()

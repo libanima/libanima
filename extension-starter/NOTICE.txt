@@ -1,0 +1,5 @@
+libanima
+
+Original libanima example code is licensed under the Mozilla Public License 2.0.
+See LICENSE. The repository-wide notices are available in ../NOTICE.txt and at
+https://libanima.github.io/NOTICE.txt.

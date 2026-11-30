@@ -1,0 +1,7 @@
+{
+  "author": "Original libanima fixture",
+  "license": "MIT",
+  "producer": "ONNX 1.17.0",
+  "purpose": "Deterministic recurrent inference integration; no learned weights",
+  "equation": "memory_out = 0.5 * features + 0.5 * memory; pose root = rest root + memory_out"
+}

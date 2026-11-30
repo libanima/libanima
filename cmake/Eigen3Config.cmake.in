@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: MPL-2.0
+# See LICENSE in the libanima source distribution.
+
+@PACKAGE_INIT@
+set(Eigen3_VERSION 3.4.0)
+if(NOT TARGET Eigen3::Eigen)
+  include("${CMAKE_CURRENT_LIST_DIR}/Eigen3Targets.cmake")
+endif()

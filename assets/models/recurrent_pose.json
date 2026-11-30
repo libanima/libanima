@@ -1,0 +1,153 @@
+{
+  "format": "libanima.inference-contract",
+  "version": 1,
+  "interval": 0.016666666666666666,
+  "length_unit": "m",
+  "up_axis": "+Y",
+  "forward_axis": "+Z",
+  "skeleton": {
+    "format": "libanima.skeleton",
+    "version": 1,
+    "joints": [
+      {
+        "name": "root",
+        "parent": -1,
+        "rest": {
+          "translation": [
+            0,
+            1,
+            0
+          ],
+          "rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "end_site": false,
+        "labels": []
+      },
+      {
+        "name": "neck",
+        "parent": 0,
+        "rest": {
+          "translation": [
+            0,
+            0.5,
+            0
+          ],
+          "rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "end_site": false,
+        "labels": []
+      },
+      {
+        "name": "tip",
+        "parent": 1,
+        "rest": {
+          "translation": [
+            0.4,
+            0,
+            0
+          ],
+          "rotation_xyzw": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        "end_site": false,
+        "labels": []
+      }
+    ]
+  },
+  "inputs": [
+    {
+      "name": "features",
+      "type": 0,
+      "shape": [
+        1,
+        3
+      ],
+      "meaning": "Desired root translation offset in metres"
+    },
+    {
+      "name": "memory",
+      "type": 0,
+      "shape": [
+        1,
+        3
+      ],
+      "meaning": "Previous filtered root offset"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "pose",
+      "type": 0,
+      "shape": [
+        1,
+        30
+      ],
+      "meaning": "Complete local translation, xyzw quaternion, and scale"
+    },
+    {
+      "name": "memory_out",
+      "type": 0,
+      "shape": [
+        1,
+        3
+      ],
+      "meaning": "Updated filtered root offset"
+    }
+  ],
+  "recurrent": [
+    {
+      "input": "memory",
+      "output": "memory_out",
+      "type": 0,
+      "shape": [
+        1,
+        3
+      ],
+      "bytes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "input_normalization": {},
+  "output_normalization": {}
+}

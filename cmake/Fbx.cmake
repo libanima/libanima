@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: MPL-2.0
+# See LICENSE in the libanima source distribution.
+
+anima_source(ufbx "https://codeload.github.com/ufbx/ufbx/tar.gz/refs/tags/v0.23.0" "efaed6c51f9c202e35255775775e3929d0c6978ddbb5cb888299f14d36c3c365")
+anima_source(stb "https://codeload.github.com/nothings/stb/tar.gz/9600522de53973336fa033a289858a4354cbb04c" "8546b1281cf61e4b5229e9eb05055d765f1b076f6ba03aab377df09a20fb613b")
+FetchContent_MakeAvailable(ufbx stb)
+add_library(anima_asset_import STATIC src/fbx.cpp src/fbx_export.cpp src/fbx_curve_edit.cpp src/obj_export.cpp ${ufbx_SOURCE_DIR}/ufbx.c)
+set_target_properties(anima_asset_import PROPERTIES EXPORT_NAME asset_import POSITION_INDEPENDENT_CODE ON)
+target_include_directories(anima_asset_import SYSTEM PRIVATE ${ufbx_SOURCE_DIR} ${stb_SOURCE_DIR})
+target_link_libraries(anima_asset_import PUBLIC anima::anima)
+foreach(adapter IN ITEMS FBX OBJ)
+  if(ANIMA_BUILD_${adapter})
+    string(TOLOWER ${adapter} name)
+    add_library(anima_${name} INTERFACE)
+    add_library(anima::${name} ALIAS anima_${name})
+    set_target_properties(anima_${name} PROPERTIES EXPORT_NAME ${name})
+    target_link_libraries(anima_${name} INTERFACE anima_asset_import)
+  endif()
+endforeach()
+install(FILES ${ufbx_SOURCE_DIR}/LICENSE DESTINATION ${CMAKE_INSTALL_DATADIR}/libanima/licenses RENAME ufbx-LICENSE)
+install(FILES ${stb_SOURCE_DIR}/LICENSE DESTINATION ${CMAKE_INSTALL_DATADIR}/libanima/licenses RENAME stb-LICENSE)

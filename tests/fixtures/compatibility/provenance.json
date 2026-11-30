@@ -1,0 +1,20 @@
+[
+  {
+    "file": "sampled-v1.anima",
+    "source": "build-viewer/cli-test.anima",
+    "sha256": "ba578a57bbcf98c9938ffe87b0824eda680b0066e9c3da41a22c41002586e0fc",
+    "provenance": "Retained from the pre-change macOS build; do not regenerate during tests."
+  },
+  {
+    "file": "compressed-v1.anima",
+    "source": "build-viewer/anima_compressed_deployment-output/runtime.anima",
+    "sha256": "40188736ed9aa42fffc203c3719c65cbcb51da02fe67d931a6663fe48fc618f3",
+    "provenance": "Retained from the pre-change macOS build; do not regenerate during tests."
+  },
+  {
+    "file": "retarget-profile-v1.json",
+    "source": "build-viewer/retarget-profile-output/profile.json",
+    "sha256": "7bcd238280abf6f447e6de33e91fbfbd5986a2b592a261c519447fc7401affb0",
+    "provenance": "Version-1 schema fixture derived from the pre-change profile; empty chain support omitted deliberately; application field tests preservation."
+  }
+]

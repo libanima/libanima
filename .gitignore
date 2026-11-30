@@ -1,0 +1,9 @@
+build*/
+.deps/
+.tools/
+.DS_Store
+imgui.ini
+*.ppm
+/install*/
+/local-output/
+__pycache__/

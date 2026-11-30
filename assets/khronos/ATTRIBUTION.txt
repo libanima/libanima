@@ -1,0 +1,24 @@
+glTF sample assets from KhronosGroup/glTF-Sample-Assets.
+The source models and animations are used unmodified. Each entry links to the
+original asset and identifies its creators and license.
+
+RiggedSimple
+Copyright 2017 Cesium. Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/RiggedSimple
+
+CesiumMan
+Copyright 2017 Cesium. Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+Copyright 2015 Cesium. Cesium logo/trademark notice:
+https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/LICENSES/LicenseRef-LegalMark-Cesium.txt
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CesiumMan
+Used in libanima's import, deformation, and retargeting examples.
+
+Fox
+Model by PixelMannen (2014), Creative Commons Zero v1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Rigging and animation by tomkranis (2014), CC BY 4.0.
+Conversion to glTF by @AsoboStudio and @scurest (2017), CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox

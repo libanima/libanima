@@ -1,0 +1,265 @@
+{
+  "format": "libanima.retarget-setup",
+  "version": 1,
+  "source_roles": [
+    {
+      "joint": "Root",
+      "role": "pelvis"
+    },
+    {
+      "joint": "Spine",
+      "role": "spine"
+    },
+    {
+      "joint": "Chest",
+      "role": "chest"
+    },
+    {
+      "joint": "Neck",
+      "role": "neck"
+    },
+    {
+      "joint": "Head",
+      "role": "head"
+    },
+    {
+      "joint": "LeftShoulder",
+      "role": "left.upper_arm"
+    },
+    {
+      "joint": "LeftElbow",
+      "role": "left.forearm"
+    },
+    {
+      "joint": "LeftWrist",
+      "role": "left.hand"
+    },
+    {
+      "joint": "LeftHip",
+      "role": "left.thigh"
+    },
+    {
+      "joint": "LeftKnee",
+      "role": "left.shin"
+    },
+    {
+      "joint": "LeftAnkle",
+      "role": "left.foot"
+    },
+    {
+      "joint": "RightShoulder",
+      "role": "right.upper_arm"
+    },
+    {
+      "joint": "RightElbow",
+      "role": "right.forearm"
+    },
+    {
+      "joint": "RightWrist",
+      "role": "right.hand"
+    },
+    {
+      "joint": "RightHip",
+      "role": "right.thigh"
+    },
+    {
+      "joint": "RightKnee",
+      "role": "right.shin"
+    },
+    {
+      "joint": "RightAnkle",
+      "role": "right.foot"
+    }
+  ],
+  "target_roles": [
+    {
+      "joint": "Skeleton_torso_joint_1",
+      "role": "pelvis"
+    },
+    {
+      "joint": "Skeleton_torso_joint_2",
+      "role": "spine"
+    },
+    {
+      "joint": "torso_joint_3",
+      "role": "chest"
+    },
+    {
+      "joint": "Skeleton_neck_joint_1",
+      "role": "neck"
+    },
+    {
+      "joint": "Skeleton_neck_joint_2",
+      "role": "head"
+    },
+    {
+      "joint": "Skeleton_arm_joint_L__4_",
+      "role": "left.upper_arm"
+    },
+    {
+      "joint": "Skeleton_arm_joint_L__3_",
+      "role": "left.forearm"
+    },
+    {
+      "joint": "Skeleton_arm_joint_L__2_",
+      "role": "left.hand"
+    },
+    {
+      "joint": "leg_joint_L_1",
+      "role": "left.thigh"
+    },
+    {
+      "joint": "leg_joint_L_2",
+      "role": "left.shin"
+    },
+    {
+      "joint": "leg_joint_L_3",
+      "role": "left.foot"
+    },
+    {
+      "joint": "leg_joint_L_5",
+      "role": "left.toe"
+    },
+    {
+      "joint": "Skeleton_arm_joint_R",
+      "role": "right.upper_arm"
+    },
+    {
+      "joint": "Skeleton_arm_joint_R__2_",
+      "role": "right.forearm"
+    },
+    {
+      "joint": "Skeleton_arm_joint_R__3_",
+      "role": "right.hand"
+    },
+    {
+      "joint": "leg_joint_R_1",
+      "role": "right.thigh"
+    },
+    {
+      "joint": "leg_joint_R_2",
+      "role": "right.shin"
+    },
+    {
+      "joint": "leg_joint_R_3",
+      "role": "right.foot"
+    },
+    {
+      "joint": "leg_joint_R_5",
+      "role": "right.toe"
+    }
+  ],
+  "pairs": [
+    {
+      "source": "Root",
+      "target": "Skeleton_torso_joint_1"
+    },
+    {
+      "source": "Spine",
+      "target": "Skeleton_torso_joint_2"
+    },
+    {
+      "source": "Chest",
+      "target": "torso_joint_3"
+    },
+    {
+      "source": "Neck",
+      "target": "Skeleton_neck_joint_1"
+    },
+    {
+      "source": "Head",
+      "target": "Skeleton_neck_joint_2"
+    },
+    {
+      "source": "LeftShoulder",
+      "target": "Skeleton_arm_joint_L__4_"
+    },
+    {
+      "source": "LeftElbow",
+      "target": "Skeleton_arm_joint_L__3_"
+    },
+    {
+      "source": "LeftWrist",
+      "target": "Skeleton_arm_joint_L__2_"
+    },
+    {
+      "source": "LeftHip",
+      "target": "leg_joint_L_1"
+    },
+    {
+      "source": "LeftKnee",
+      "target": "leg_joint_L_2"
+    },
+    {
+      "source": "LeftAnkle",
+      "target": "leg_joint_L_3"
+    },
+    {
+      "source": "RightShoulder",
+      "target": "Skeleton_arm_joint_R"
+    },
+    {
+      "source": "RightElbow",
+      "target": "Skeleton_arm_joint_R__2_"
+    },
+    {
+      "source": "RightWrist",
+      "target": "Skeleton_arm_joint_R__3_"
+    },
+    {
+      "source": "RightHip",
+      "target": "leg_joint_R_1"
+    },
+    {
+      "source": "RightKnee",
+      "target": "leg_joint_R_2"
+    },
+    {
+      "source": "RightAnkle",
+      "target": "leg_joint_R_3"
+    },
+    {
+      "source": null,
+      "target": "leg_joint_L_5"
+    },
+    {
+      "source": null,
+      "target": "leg_joint_R_5"
+    }
+  ],
+  "source_root": "Root",
+  "target_root": "Skeleton_torso_joint_1",
+  "root_scale_chains": [
+    {
+      "source_root": "LeftHip",
+      "source_tip": "LeftAnkle",
+      "target_root": "leg_joint_L_1",
+      "target_tip": "leg_joint_L_3"
+    },
+    {
+      "source_root": "RightHip",
+      "source_tip": "RightAnkle",
+      "target_root": "leg_joint_R_1",
+      "target_tip": "leg_joint_R_3"
+    }
+  ],
+  "scale_mode": "relative_local",
+  "source_reference_root": "first_frame",
+  "calibration_joints": [
+    "Skeleton_torso_joint_1",
+    "Skeleton_torso_joint_2",
+    "torso_joint_3",
+    "Skeleton_neck_joint_1",
+    "Skeleton_arm_joint_L__4_",
+    "Skeleton_arm_joint_L__3_",
+    "leg_joint_L_1",
+    "leg_joint_L_2",
+    "leg_joint_L_3",
+    "Skeleton_arm_joint_R",
+    "Skeleton_arm_joint_R__2_",
+    "leg_joint_R_1",
+    "leg_joint_R_2",
+    "leg_joint_R_3"
+  ],
+  "rotation_chains": []
+}

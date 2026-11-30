@@ -1,0 +1,24 @@
+libanima
+
+Original C++ source, examples, tests, and build scripts are licensed under the
+Mozilla Public License 2.0 (MPL-2.0). See LICENSE for the complete terms.
+
+Third-party dependencies and externally sourced assets retain their respective
+licenses and attribution. They are not relicensed by this notice. Eigen uses
+MPL-2.0; GLFW uses zlib/libpng; Dear ImGui, nlohmann/json, cgltf, and ONNX Runtime
+use MIT; stb and ufbx provide MIT and public-domain alternatives. zlib uses
+the zlib license. Consult each dependency for its complete terms.
+
+Installed distributions include the notices for bundled components in
+share/libanima/licenses. ONNX Runtime is an external dependency and retains
+its own LICENSE and ThirdPartyNotices.txt. Asset attribution is in
+assets/khronos/ATTRIBUTION.txt and the applicable fixture provenance files.
+
+The optional USD adapter links to an externally supplied OpenUSD SDK. OpenUSD
+v26.11.1 uses the Tomorrow Open Source Technology License 1.0; its SDK and
+dependencies retain their own notices. The SDK is not bundled with libanima.
+The USD adapter includes the CPU topology evaluator from Pixar OpenSubdiv v3.6.1.
+Its modified Apache 2.0 license is installed as OpenSubdiv-LICENSE.txt.
+
+The original recurrent inference test model is provided under the MIT License.
+See assets/models/LICENSE.txt and assets/models/provenance.json.

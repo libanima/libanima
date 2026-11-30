@@ -1,0 +1,1 @@
+Original libanima procedural motion retained as the sampling benchmark input. MPL-2.0. 62 joints, 181 frames, 60 Hz, metres, right-handed Y up. This fixture preserves the exact input used by the recorded runtime comparison; it is independent of later presentation changes to downloadable example motions. SHA-256: d2f3b9448f2383cfb772dbeb213efbb0acd4ed848b2b8cb212a9765d25c629ea
